@@ -1,67 +1,72 @@
-# 👩🏻‍💻 Maria Eduarda Gomes
+<div align="center">
 
-🎯 **Foco em backend, engenharia de dados e desenvolvimento de software**  
-📍 **Brasília/DF | Remoto • Híbrido • Presencial**
+# Maria Eduarda Gomes
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=2EA44F&background=00000000&center=true&vCenter=true&width=540&height=30&lines=Engenharia+de+Software+%40+UnB+%7C+Residente+em+IA+%40+ELDORADO;Python+%E2%80%A2+Dados+%E2%80%A2+Backend+%E2%80%A2+Sistemas+Multiagente;while(alive)+%7B+build()%3B+learn()%3B+improve()%3B+%7D" alt="Typing SVG" />
+
+<p>
+  <a href="https://linkedin.com/in/eduardaggomes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> &nbsp;
+  <a href="https://huggingface.co/eduarda-ogomes"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a> &nbsp;
+  <a href="mailto:eduarda.ogommes@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+</div>
 
 ---
 
-## 🚀 Sobre mim
+### Sobre
 
-- 🎓 Engenharia de Software (Universidade de Brasília – UnB) – 4º semestre
-- 💻 Projetos em **backend, APIs REST, banco de dados e automações**
-- 🔧 Uso de **Linux + Git** no desenvolvimento
-- 🤖 Interesse em **IA Generativa e automações inteligentes**
+- Estudante de **Engenharia de Software** na Universidade de Brasília (**UnB**).
+- Residente e pesquisadora em **Inteligência Artificial** no **Instituto de Pesquisas ELDORADO** (em parceria com a UnB e o LabLivre), trabalhando com sistemas multiagente, RAG, análise de dados e LLMs locais.
+- Experiência em **backend e banco de dados** (PostgreSQL, SQLAlchemy, APIs em Python) e base em **algoritmos e estruturas de dados**.
 
+---
 
+### Projetos em Destaque
 
-## 🛠️ Tecnologias
+| Projeto | Descrição | Stack |
+| :--- | :--- | :--- |
+| [**Dossiê**](https://github.com/eduarda-ogomes/Dossie) | Sistema multiagente para avaliar a confiabilidade de notícias com busca de evidências (RAG), análise retórica e perguntas socráticas — inferência 100% local e sem veredito binário. | `Python` `LangGraph` `ChromaDB` `Streamlit` `pytest` |
+| [**CREDIFAB**](https://github.com/FGA0138-MDS-Ajax/2026.1-T01-Parnas) | Plataforma web para apoiar micro e pequenas empresas na organização financeira e no acesso a crédito. Atuação como Analista de Banco de Dados (modelagem relacional, ORM e migrations). | `PostgreSQL` `SQLAlchemy` `Flask` `React` |
+| [**Residência IA — Desafio 2**](https://github.com/Residencia-IA-Challenge-2-Grupo-7/residencia-ia-g7-challenge2) | Pipeline de IA aplicada e NLP desenvolvido durante o programa de residência no ELDORADO. | `Python` `NLP` `Docker` |
 
-<div align="center">
+---
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" width="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" width="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" width="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" width="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" width="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" title="Next.js" width="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL" width="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" title="Prisma" width="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" width="48"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" title="Linux" width="48"/>
+### Tecnologias
 
-</div>
-
-
-
-## 🔥 Projetos
-
-<div align="center">
-
-| 🏠 Cleanarquia | 🏦 Credifab |
-|:---:|:---:|
-| Aplicação full stack com gamificação | Sistema de gestão financeira |
-| `TypeScript` `Next.js` `PostgreSQL` `Prisma` | `Python` `Flask` `React` `PostgreSQL` |
-| [![GitHub](https://img.shields.io/badge/▶️_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eduarda-ogomes/cleanarquia) | [![GitHub](https://img.shields.io/badge/▶️_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FGA0138-MDS-Ajax/2026.1-T01-Parnas) |
-
-</div>
-
-
-
-## 📫 Contato
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/eduardaggomes/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:eduarda.ogommes@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/eduarda-ogomes">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</div>
-
-
-
-
-**Última atualização:** Junho 2026 ✨
+<table>
+  <thead>
+    <tr>
+      <th align="center">Linguagens</th>
+      <th align="center">IA, Dados & Backend</th>
+      <th align="center">Ferramentas & DevOps</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=python" width="30" height="30" alt="Python" />
+        <img src="https://skillicons.dev/icons?i=cpp" width="30" height="30" alt="C++" />
+        <img src="https://skillicons.dev/icons?i=c" width="30" height="30" alt="C" />
+        <br />
+        <sub><b>Python • C++ • C</b></sub>
+      </td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=postgres" width="30" height="30" alt="PostgreSQL" />
+        <img src="https://skillicons.dev/icons?i=flask" width="30" height="30" alt="Flask" />
+        <img src="https://skillicons.dev/icons?i=fastapi" width="30" height="30" alt="FastAPI" />
+        <img src="https://skillicons.dev/icons?i=pytorch" width="30" height="30" alt="PyTorch" />
+        <br />
+        <sub><b>PostgreSQL • SQLAlchemy • LangGraph • RAG • Streamlit</b></sub>
+      </td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=docker" width="30" height="30" alt="Docker" />
+        <img src="https://skillicons.dev/icons?i=git" width="30" height="30" alt="Git" />
+        <img src="https://skillicons.dev/icons?i=githubactions" width="30" height="30" alt="GitHub Actions" />
+        <img src="https://skillicons.dev/icons?i=linux" width="30" height="30" alt="Linux" />
+        <br />
+        <sub><b>Docker • Git • GitHub Actions • Linux • pytest</b></sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
